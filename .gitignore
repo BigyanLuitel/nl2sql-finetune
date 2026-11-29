@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+data/raw/
+*.safetensors
+*.bin
+*.gguf
+outputs/
+.env
