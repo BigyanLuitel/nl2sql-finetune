@@ -229,3 +229,5 @@ data/raw/
 *.gguf
 outputs/
 .env
+
+test.db
